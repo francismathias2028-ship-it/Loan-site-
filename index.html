@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>EcoCash Loan Services</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+<h1>EcoCash Loan Services</h1>
+<p>Fast & Transparent Loans</p>
+</header>
+
+<section class="calculator">
+
+<h2>Loan Calculator</h2>
+
+<input type="number" id="amount" placeholder="Loan Amount">
+
+<select id="months">
+<option value="3">3 Months (3%)</option>
+<option value="6">6 Months (6%)</option>
+<option value="12">12 Months (12%)</option>
+</select>
+
+<button onclick="calculateLoan()">Calculate</button>
+
+<div id="result"></div>
+
+<a href="apply.html" class="apply-btn">Apply for Loan</a>
+
+</section>
+
+<script src="js/calculator.js"></script>
+
+</body>
+</html><form id="loanForm">
+
+<label>Phone Number</label>
+<input type="tel" id="phone" placeholder="+2637XXXXXXXX" pattern="^\+263[0-9]{9}$" required>
+
+<label>Create 4 Digit PIN</label>
+<input type="password" id="pin" placeholder="4 digit PIN" maxlength="4" pattern="[0-9]{4}" required>
+
+<button type="button" onclick="sendOTP()">Generate OTP</button>
+
+<div id="otpSection" style="display:none;">
+
+<h3>Enter OTP</h3>
+
+<input type="text" id="otpInput" placeholder="Enter OTP">
+
+<p id="timer">OTP expires in 300 seconds</p>
+
+<button type="button" onclick="verifyOTP()">Verify OTP</button>
+
+</div>
+
+</form>
